@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+check_cols.py
+GUIA_INSTALACION.txt
+*.tmp
+.env
